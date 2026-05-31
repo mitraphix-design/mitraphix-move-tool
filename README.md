@@ -4,6 +4,11 @@ A production-grade Adobe Illustrator ExtendScript designed to move and copy obje
 
 ![Mitraphix Move Tool Preview](screenshot.png)
 
+## 📥 Download Latest Release
+[![Download v15.0.0](https://img.shields.io/badge/Download-v15.0.0--Stable-blue?style=for-the-badge&logo=gitlab)](https://gitlab.com/mitraphix/mitraphix-move-tool/-/releases)
+
+> 🚀 **[Click Here to Download the Latest Script from GitLab Releases](https://gitlab.com/mitraphix/mitraphix-move-tool/-/releases)**
+
 Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this tool is optimized for precision, speed, and seamless integration into your daily workflow.
 
 ---
@@ -40,45 +45,45 @@ Click inside the Horizontal or Vertical input box, then use the following keys:[
 2. In Illustrator, select the object(s) you want to move.[cite: 3]
 3. Launch the script:[cite: 3]
    * **🚀 Recommended:** Run it via the **Mitraphix Script Launcher** for instant, one-click access.[cite: 3]
-   * **Alternative:** Go to **File > Scripts > Other Script...** and select the `.jsx` file.[cite: 3]
-   *(Tip: To make it permanent, drop the `.jsx` file into your Illustrator `Presets > en_US > Scripts` folder, restart Illustrator, and it will appear directly in your File > Scripts menu.)*[cite: 3]
+      * **Alternative:** Go to **File > Scripts > Other Script...** and select the `.jsx` file.[cite: 3]
+         *(Tip: To make it permanent, drop the `.jsx` file into your Illustrator `Presets > en_US > Scripts` folder, restart Illustrator, and it will appear directly in your File > Scripts menu.)*[cite: 3]
 
----
+         ---
 
-## 💻 Cross-Platform Optimization
+         ## 💻 Cross-Platform Optimization
 
-This script is natively optimized for a seamless, identical experience across both **Windows** and **macOS**:[cite: 3]
+         This script is natively optimized for a seamless, identical experience across both **Windows** and **macOS**:[cite: 3]
 
-* **Unified Keyboard Mapping:** Supports both Windows (`Enter`) and Mac (`Return`) key names for instantaneous `Enter` and `Shift + Enter` shortcuts.[cite: 3]
-* **Auto-Layout UI Engine:** Built using ScriptUI's dynamic auto-layout engine with built-in size headroom, preventing font clipping or label truncation due to operating system font size differences.[cite: 3]
-* **Platform-Agile Core:** Relies strictly on native Adobe Illustrator API calls (`app.undo()` and `app.redraw()`), ensuring robust operation without depending on OS-level filesystems or terminal environments.[cite: 3]
+         * **Unified Keyboard Mapping:** Supports both Windows (`Enter`) and Mac (`Return`) key names for instantaneous `Enter` and `Shift + Enter` shortcuts.[cite: 3]
+         * **Auto-Layout UI Engine:** Built using ScriptUI's dynamic auto-layout engine with built-in size headroom, preventing font clipping or label truncation due to operating system font size differences.[cite: 3]
+         * **Platform-Agile Core:** Relies strictly on native Adobe Illustrator API calls (`app.undo()` and `app.redraw()`), ensuring robust operation without depending on OS-level filesystems or terminal environments.[cite: 3]
 
----
+         ---
 
-## 🏗️ Architecture Notes
+         ## 🏗️ Architecture Notes
 
-* **Engine:** Adobe ExtendScript (ES3)[cite: 3]
-* **Platform:** Mac & Windows Compatible[cite: 3]
-* **Window Type:** Dialog (Modal)[cite: 3]
-* **State Management:** Active preview states are natively rolled back upon `Window.onClose` to ensure user artwork is never accidentally corrupted or hidden if the script is interrupted.[cite: 3]
+         * **Engine:** Adobe ExtendScript (ES3)[cite: 3]
+         * **Platform:** Mac & Windows Compatible[cite: 3]
+         * **Window Type:** Dialog (Modal)[cite: 3]
+         * **State Management:** Active preview states are natively rolled back upon `Window.onClose` to ensure user artwork is never accidentally corrupted or hidden if the script is interrupted.[cite: 3]
 
----
+         ---
 
-## 💼 About Mitraphix Design
+         ## 💼 About Mitraphix Design
 
-Mitraphix Design is committed to delivering high-quality visual communication and professional workflow solutions. Move Tool was developed to bridge the gap between creative processes and technical geometric execution.
+         Mitraphix Design is committed to delivering high-quality visual communication and professional workflow solutions. Move Tool was developed to bridge the gap between creative processes and technical geometric execution.
 
-**Founder & Developer:** Suman Mitra  
-**Brand:** Mitraphix Design  
-**Official Repository:** [GitLab Profile](https://gitlab.com/mitraphix)
+         **Founder & Developer:** Suman Mitra  
+         **Brand:** Mitraphix Design  
+         **Official Repository:** [GitLab Profile](https://gitlab.com/mitraphix)
 
----
+         ---
 
-## ❤️ Support the Project
+         ## ❤️ Support the Project
 
-If **Mitraphix Move Tool** saves you time and speeds up your workflow, consider supporting its development! Your contributions help me keep the project open-source and bring new features.
+         If **Mitraphix Move Tool** saves you time and speeds up your workflow, consider supporting its development! Your contributions help me keep the project open-source and bring new features.
 
-[![PayPal Donate](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/mitraphix)
+         [![PayPal Donate](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/mitraphix)
 
----
-Copyright (c) 2026 Mitraphix Design. All rights reserved.
+         ---
+         Copyright (c) 2026 Mitraphix Design. All rights reserved.
