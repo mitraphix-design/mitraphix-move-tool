@@ -13,6 +13,14 @@ Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this tool is opti
 
 ---
 
+## 🎬 Video Demonstration
+
+[![Mitraphix Move Tool Video Demonstration](https://img.youtube.com/vi/qDeHtX-tOv8/hqdefault.jpg)](https://youtu.be/qDeHtX-tOv8)
+
+Click the thumbnail above to watch the demonstration on YouTube.
+
+---
+
 ## 🚀 Core Features
 
 * **True Diagonal Movement:** Calculates the exact geometric angle of any shape.[cite: 3]
